@@ -1,55 +1,23 @@
-<a href="https://joshsegatt.com">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-motion-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-motion-light.svg">
-    <img src="./assets/hero-light.png" width="100%" alt="Josh Segatt — Software engineer and co-founder of SG Tecnologia e Automações. Fix the cause. Prove the change.">
-  </picture>
-</a>
+<a href="https://joshsegatt.com"><img src="./assets/segatt-frames.svg" width="100%" alt="Josh Segatt — Software Engineer"></a>
 
-**I build AI systems and developer tools with one standard: the result must be verifiable.**
+I build software for creators and developers. My two main projects are **FramesUI**, a desktop studio for local AI generation, and **SeniorOS**, a set of skills for coding agents.
 
-[Portfolio](https://joshsegatt.com) · [Company](https://github.com/sg-tecnologia-automacoes) · [Contact](mailto:josuesegatofilho@gmail.com)
+Co-founder at [SG Tecnologia e Automações](https://github.com/sg-tecnologia-automacoes) · [Portfolio](https://joshsegatt.com) · [Email me](mailto:josuesegatofilho@gmail.com)
 
-### [SeniorOS](https://github.com/joshsegatt/SeniorOS)
+## [FramesUI](https://github.com/joshsegatt/FramesUI)
 
-Coding agents that fix the cause, not the symptom.
+Generate images and video on your own GPU. FramesUI checks which models fit your hardware before you download them. Start with a prompt, then open **View nodes** to edit the workflow behind it.
 
-<a href="https://github.com/joshsegatt/SeniorOS/blob/main/brand/social/proof.mp4">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/joshsegatt/SeniorOS/main/brand/social/results.svg">
-    <img src="https://raw.githubusercontent.com/joshsegatt/SeniorOS/main/brand/social/proof.gif" width="100%" alt="SeniorOS benchmark and recorded proof: Sonnet 5.5 alone passes 2 of 6 hidden tests; with SeniorOS, 6 of 6.">
-  </picture>
-</a>
+<a href="https://github.com/joshsegatt/FramesUI"><img src="https://raw.githubusercontent.com/joshsegatt/FramesUI/main/site/public/media/en/result.jpg" width="100%" alt="FramesUI showing a red fox in a snowy forest alongside the prompt, model, seed and GPU memory requirements."></a>
 
-<sub>Same bug. Same model. Two recorded runs. <a href="https://github.com/joshsegatt/SeniorOS/blob/main/brand/social/proof.mp4">Watch the film.</a></sub>
+[**Download the beta for Windows or Linux**](https://github.com/joshsegatt/FramesUI/releases/latest) · [Read the guide](https://joshsegatt.github.io/FramesUI/) · [Source code](https://github.com/joshsegatt/FramesUI)
 
-**0/15 → 15/15** on held-out Claude Opus root-cause tasks. [Methodology and limitations](https://github.com/joshsegatt/SeniorOS/tree/main/evals/bench).
+## [SeniorOS](https://github.com/joshsegatt/SeniorOS)
 
-### Selected work
+A hotel kiosk can’t find a guest. The bug is in the way a separate sync service stores names. Where does your coding agent make the fix?
 
-[chit](https://github.com/joshsegatt/chit) — verifiable delivery · [Segatt Lab](https://github.com/joshsegatt/Segatt-Lab) — reversible Windows tuning · [BatteryLife](https://github.com/joshsegatt/BatteryLife) — read-only device intelligence.
+I built SeniorOS to help agents trace bugs across modules, fix the code that introduced the error and run checks before reporting success.
 
-<details>
-<summary><b>Explore Segatt Lab in motion</b></summary>
+In the project benchmark, Claude Opus passed **15/15 runs with SeniorOS** and **0/15 on its own**. The benchmark used five trials per bug and focused on three bugs Opus consistently failed to fix in preliminary tests.
 
-<a href="https://github.com/joshsegatt/Segatt-Lab">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/segatt-lab-dark.png">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/segatt-lab-light.png">
-    <img src="https://raw.githubusercontent.com/joshsegatt/Segatt-Lab/main/docs/assets/lab-scene.gif" width="100%" alt="Segatt Lab's desktop animation shows the scientist moving between PC components as real tuning changes apply.">
-  </picture>
-</a>
-
-[Source](https://github.com/joshsegatt/Segatt-Lab) · [Download](https://github.com/joshsegatt/Segatt-Lab/releases/latest)
-
-</details>
-
-<sub>TypeScript · Rust · Python · AI engineering · Native systems</sub>
-
-<details>
-<summary>Contribution activity</summary>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joshsegatt/Joshsegatt/output/github-contribution-grid-snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/joshsegatt/Joshsegatt/output/github-contribution-grid-snake.svg" width="100%" alt="Animated contribution calendar.">
-</picture>
-</details>
+[**Install SeniorOS**](https://github.com/joshsegatt/SeniorOS#install) · [Inspect the benchmark and its limits](https://github.com/joshsegatt/SeniorOS/tree/main/evals/bench) · [Explore the skills](https://github.com/joshsegatt/SeniorOS#core-skills)
