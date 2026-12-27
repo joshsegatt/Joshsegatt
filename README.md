@@ -1,23 +1,26 @@
 <a href="https://joshsegatt.com"><img src="./assets/segatt-frames.svg" width="100%" alt="Josh Segatt — Software Engineer"></a>
 
-I build software for creators and developers. My two main projects are **FramesUI**, a desktop studio for local AI generation, and **SeniorOS**, a set of skills for coding agents.
+I build [**FramesUI**](https://github.com/joshsegatt/FramesUI), a desktop studio for generating images and video on your own GPU, and [**SeniorOS**](https://github.com/joshsegatt/SeniorOS), a set of skills and plugins for coding agents.
 
-Co-founder at [SG Tecnologia e Automações](https://github.com/sg-tecnologia-automacoes) · [Portfolio](https://joshsegatt.com) · [Email me](mailto:josuesegatofilho@gmail.com)
+Co-founder at [SG Tecnologia e Automações](https://github.com/sg-tecnologia-automacoes) · [Portfolio](https://joshsegatt.com) · [Email](mailto:josuesegatofilho@gmail.com)
 
-## [FramesUI](https://github.com/joshsegatt/FramesUI)
+### [FramesUI](https://github.com/joshsegatt/FramesUI) · Keeping a character consistent across shots
 
-Generate images and video on your own GPU. FramesUI checks which models fit your hardware before you download them. Start with a prompt, then open **View nodes** to edit the workflow behind it.
+One of the hardest parts of making a film with AI is getting the same person back in the next shot. In Studio, you approve a character sheet once. A local vision model checks each opening frame against it. When you link two shots as a continuous take, the second starts on the last frame of the first.
 
-<a href="https://github.com/joshsegatt/FramesUI"><img src="https://raw.githubusercontent.com/joshsegatt/FramesUI/main/site/public/media/en/result.jpg" width="100%" alt="FramesUI showing a red fox in a snowy forest alongside the prompt, model, seed and GPU memory requirements."></a>
+[**Download the beta**](https://github.com/joshsegatt/FramesUI/releases/latest) · [Studio guide](https://joshsegatt.github.io/FramesUI/guide/director) · [Shot sequencing and frame checks](https://github.com/joshsegatt/FramesUI/blob/main/src/engine/director.mjs)
 
-[**Download the beta for Windows or Linux**](https://github.com/joshsegatt/FramesUI/releases/latest) · [Read the guide](https://joshsegatt.github.io/FramesUI/) · [Source code](https://github.com/joshsegatt/FramesUI)
+<details>
+<summary>View screenshot · Image generation on a 16 GB GPU</summary>
 
-## [SeniorOS](https://github.com/joshsegatt/SeniorOS)
+<a href="https://github.com/joshsegatt/FramesUI"><img src="https://raw.githubusercontent.com/joshsegatt/FramesUI/main/site/public/media/en/result.jpg" width="100%" alt="FramesUI showing a fox in a snowy forest, the generation settings and the model’s memory requirements."></a>
 
-A hotel kiosk can’t find a guest. The bug is in the way a separate sync service stores names. Where does your coding agent make the fix?
+</details>
 
-I built SeniorOS to help agents trace bugs across modules, fix the code that introduced the error and run checks before reporting success.
+### [SeniorOS](https://github.com/joshsegatt/SeniorOS) · Testing a fix before the agent stops
 
-In the project benchmark, Claude Opus passed **15/15 runs with SeniorOS** and **0/15 on its own**. The benchmark used five trials per bug and focused on three bugs Opus consistently failed to fix in preliminary tests.
+I test coding agents on bugs where the symptom appears in one module and the cause lives in another. In one case, a check-in kiosk can’t find a guest because a sync service stores the same name in a different Unicode form.
 
-[**Install SeniorOS**](https://github.com/joshsegatt/SeniorOS#install) · [Inspect the benchmark and its limits](https://github.com/joshsegatt/SeniorOS/tree/main/evals/bench) · [Explore the skills](https://github.com/joshsegatt/SeniorOS#core-skills)
+The debugging skill tells the agent to trace where the data first went wrong. When Claude Code tries to stop, the plugin runs the project’s checks and sends failures back to the agent with the actual output.
+
+[**Install SeniorOS**](https://github.com/joshsegatt/SeniorOS#install) · [Debugging skill](https://github.com/joshsegatt/SeniorOS/blob/main/skills/senior-debugging/SKILL.md) · [Claude Code hook](https://github.com/joshsegatt/SeniorOS/blob/main/adapters/claude-code/hooks/stop-gate.mjs) · [Benchmark and limitations](https://github.com/joshsegatt/SeniorOS/tree/main/evals/bench)
